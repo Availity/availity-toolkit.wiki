@@ -154,4 +154,12 @@ $stateProvider
   controller: AppController
 });
 ```
+- `AvApiReource` configuration changed.  Makes sure to update all code extending from this class with new configuration:
+
+```js
+new AvApiResource({
+  path: '/api/sdk/platform',
+  name: '/disclaimers'
+}));
+```
 
