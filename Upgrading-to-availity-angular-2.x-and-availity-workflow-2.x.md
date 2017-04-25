@@ -7,7 +7,7 @@
 - Remove `./node_modules`
 - Rename all `.eslintrc` to `.eslintrc.yaml` or `.eslintrc.json`
 - Delete `gulpfile.js`
-- Delete `developer-config.js` since the name has changed to `workflow.js` and also format has changed.  Please see the [availity-workflow@v2](https://github.com/Availity/availity-workflow/tree/feature/v2) documetation to view all options for `workflow.js`.
+- Delete `developer-config.js` since the name has changed to `workflow.js` and also format has changed.  Please see the [availity-workflow@v2](https://github.com/Availity/availity-workflow/tree/feature/v2) documentation to view all options for `workflow.js`.
 - Update `devDependencies`
 
 ```json
@@ -23,7 +23,7 @@
 }
 ```
 
-- Update `depdendencies`
+- Update `dependencies`
 
 ```json
 "dependencies": {
@@ -79,7 +79,7 @@
     - [Lebab - Visual Studio Code ](https://marketplace.visualstudio.com/items?itemName=mrmlnc.vscode-lebab)    
     - [Lebab - Atom](https://github.com/ga2mer/atom-lebab)
     - [Lebab - Sublime](https://github.com/inkless/lebab-sublime)
-- Modify `index.js` to use proper importing and Angular intiliazing with ES6 syntax
+- Modify `index.js` to use proper importing and Angular initializing with ES6 syntax
 
 ```js
 import 'jquery';
@@ -112,13 +112,13 @@ app.addModules([
 ```
 - Rename `specs.js` to `specs-bundle.js` and update the files contents to match [availity-toolkit/project/app/specs-bundle.js](https://github.com/Availity/availity-toolkit/blob/master/project/app/specs-bundle.js)
 - Delete `vendor.js` but before doing so move all 3rd party references to `index.js`.  `availity-workflow v2` automatically bundles 3rd party libs from `node_modules` folder in a vendor bundle when building assets for `staging` or `production`.
-- **Caution**: If the app appears to do nothign then try restoring old hash prefix:
+- **Caution**: If the app appears to do nothing then try restoring old hash prefix:
 ```js
   appModule.config(['$locationProvider', function($locationProvider) {
     $locationProvider.hashPrefix('');
   }]);
 ```
-- Block UI is now inegrated.  Inject `avBlockManager` instead of `blockUI`.  
+- Block UI is now integrated.  Inject `avBlockManager` instead of `blockUI`.  
 
 ```js
 const block = avBlockManager.get('avBlock');
