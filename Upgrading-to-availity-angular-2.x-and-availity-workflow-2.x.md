@@ -162,4 +162,6 @@ new AvApiResource({
   name: '/disclaimers'
 }));
 ```
+- Change name of directive from `avHasPermission` -> `avHidePermission`
+- Change name of directive from `avBreadcrumbs` -> `avSpacesBreadcrumbs`
 
