@@ -140,6 +140,18 @@ $stateProvider
   controller: AppController
 });
 ```
+For `ng-include`, we recommend not harding template paths in the HTML.  Instead, add the cache key in `$scope` which can then be referenced by `ng-include`:
+
+```js
+import disclaimer from './disclaimer.html’;
+// add returned template cache key to scope or view model
+$scope.vm.template = disclaimer;
+```
+```html
+// use cache key instead of hard code path
+<div ng-include=“vm.template"></div>
+```
+
 - Templates imported with extension `*.htm` will  return the template string and should be used with `template` configurations:
 
 ```js
