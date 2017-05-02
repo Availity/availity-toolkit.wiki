@@ -163,5 +163,5 @@ new AvApiResource({
 }));
 ```
 - Change name of directive from `avHasPermission` -> `avHidePermission`
-- Change name of directive from `avBreadcrumbs` -> `avSpacesBreadcrumbs`
+- `avBreadcrumbs`is not included in `availity-angular v2`
 
