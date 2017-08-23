@@ -166,7 +166,7 @@ $stateProvider
   controller: AppController
 });
 ```
-- `AvApiReource` configuration changed.  Makes sure to update all code extending from this class with new configuration:
+- `AvApiResource` configuration changed.  Makes sure to update all code extending from this class with new configuration:
 
 ```js
 new AvApiResource({
