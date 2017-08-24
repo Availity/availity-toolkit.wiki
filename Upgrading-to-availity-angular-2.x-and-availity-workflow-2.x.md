@@ -13,8 +13,8 @@
 ```json
 "devDependencies": {
   "angular-mocks": "^1.6.2",
-  "availity-workflow": "^2.0.0-rc.6",
-  "availity-workflow-angular": "^2.0.0-rc.6",
+  "availity-workflow": "^2.0.0",
+  "availity-workflow-angular": "^2.0.0",
   "babel-eslint": "^7.2.3",
   "cross-env": "^3.1.4",
   "eslint": "^3.19.0",
