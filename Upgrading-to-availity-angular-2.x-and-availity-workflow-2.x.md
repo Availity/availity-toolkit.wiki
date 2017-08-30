@@ -100,7 +100,7 @@ import { availity, availityUi, availityConfig } from 'availity-angular';
 import uiRouter from 'angular-ui-router';
 import shims from 'angular-shims-placeholder';
 
-// Look ma no 'stings
+// Look ma no 'strings
 app.addModules([
   availity,
   availityUi,
