@@ -7,7 +7,7 @@
 - Remove `./node_modules`
 - Rename all `.eslintrc` to `.eslintrc.yaml` or `.eslintrc.json`
 - Delete `gulpfile.js`
-- Delete `developer-config.js` since the name has changed to `workflow.js` and also format has changed.  Please see the [availity-workflow@v2](https://github.com/Availity/availity-workflow/tree/feature/v2) documentation to view all options for `workflow.js`.
+- Delete `developer-config.js` since the name has changed to `workflow.js` and also format has changed.  Please see the [availity-workflow@v2](https://github.com/Availity/availity-workflow#options) documentation to view all options for `workflow.js`.
 - Update `devDependencies`
 
 ```json
